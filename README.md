@@ -1,4 +1,4 @@
-# wellness-Quest[Index.html](https://github.com/user-attachments/files/21799531/Index.html)
+# wellness-Quest[index.html](https://github.com/user-attachments/files/21799531/Index.html)
 <!DOCTYPE html>
 <html lang="en">
 <head>
